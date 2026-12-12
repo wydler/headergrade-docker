@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Override with --build-arg NODE_IMAGE=node:22-alpine@sha256:<digest> to pin the base image.
-ARG NODE_IMAGE=node:26.13.1-alpine3.24@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5
+ARG NODE_IMAGE=node:26.14.0-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f
 FROM ${NODE_IMAGE}
 
 LABEL org.opencontainers.image.title="HeaderGrade Docker"
